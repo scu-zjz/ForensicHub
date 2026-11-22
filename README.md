@@ -53,8 +53,9 @@ We make the FIDL leaderboard for unified ranking model's generalization across a
 </div>
 
 ## 🚤News
+- [2026.10] Our work, **[PAL](https://arxiv.org/abs/2610.07916)**, has been accepted to **NeurIPS 2026(Oral)**. It explicitly disentangles manipulation artifacts through pairwise edit relations to improve image manipulation localization across diverse architectures.
 - [2026.7.27] This is a starting case for training and inference using the SICA model on the OpenMMSec dataset with ForensicHub, which can be used as a reference: https://github.com/scu-zjz/Strarting_case_for_ForensicHub_by_SICA.
-- [2026.6.19] Our latest work, RITA, has been accepted by CVPR 2026 Findings. The repository is available at: https://github.com/scu-zjz/RITA.
+- [2026.6.19] Our work, RITA, has been accepted by CVPR 2026 Findings. The repository is available at: https://github.com/scu-zjz/RITA.
 - [2026.6.8] Our proposed first unified fake image detection paradigm and comprehensive dataset, OpenMMSec, has been accepted by ICML 2026. The repository is available at: https://github.com/venus-guangjian/SICA_OpenMMSec.
 - [2025.7.17] Released some missing pretrain weights for DocTamper Detection models, see this [issue](https://github.com/scu-zjz/ForensicHub/issues/9) for details.
 - [2025.7.11] We update to a *lazy-load version* of MODEL and POSTFUNC. The package will be checked when the model is actually used, which reduces unnecessary package installation. 
